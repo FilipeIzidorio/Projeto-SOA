@@ -1,13 +1,41 @@
-# Aula Exemplo Arquitetura SOA com Docker e k8s
-Disciplina de Sistemas Distribuídos
+# 🏗️ Arquitetura SOA com Docker e Kubernetes
+### Disciplina: **Sistemas Distribuídos**
 
+Este projeto demonstra uma arquitetura baseada em **SOA (Service-Oriented Architecture)** integrando:
+- ✔ **Consul** – Service Discovery  
+- ✔ **Circuit Breaker** – API Gateway  
+- ✔ **Kafka** – Comunicação assíncrona  
+- ✔ **Prometheus** – Monitoramento  
+- ✔ **Grafana** – Dashboards  
+- ✔ **Docker** e **Kubernetes (k8s)** – Orquestração  
 
-## Recursos da Arquitetura construida:
-[x] Service Discovery com Consul
-[x] Circuit Breaker no API Gateway
-[x] Kafka para comunicação assíncrona
-[x] Prometheus para monitoramento
-[x] Docker e/ou Kubernetes para orquestração
+---
+
+# 📘 Visão Geral da Arquitetura
+
+A arquitetura implementa:
+- API Gateway com Circuit Breaker  
+- Microserviços independentes (Usuários e Posts)  
+- Kafka + Zookeeper para mensageria  
+- Consul para registro e descoberta de serviços  
+- Prometheus para coleta de métricas  
+- Grafana para visualizações e dashboards  
+
+---
+
+# ⚙️ Pré-requisitos
+
+### Necessário:
+- Docker Desktop  
+- Docker Compose  
+- (Opcional) Kubernetes habilitado  
+- PowerShell (Windows) ou Bash (Unix)
+
+---
+
+# 🪟 Execução no Windows (PowerShell como Administrador)
+
+## ✅ 1. Preparar ambiente (se ainda não tiver Docker/K8s configurados)
 
 ## Como executar:
 
